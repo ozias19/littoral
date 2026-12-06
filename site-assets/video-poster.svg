@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Le Littoral, Grand-Popo, Bénin">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#087c89"/>
+      <stop offset="0.55" stop-color="#087d63"/>
+      <stop offset="1" stop-color="#064b43"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#65b99a"/>
+      <stop offset="1" stop-color="#087d63"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9e9d9"/>
+      <stop offset="1" stop-color="#afcb61"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#sky)"/>
+  <circle cx="985" cy="135" r="92" fill="#d9e9d9" opacity=".18"/>
+  <circle cx="985" cy="135" r="54" fill="#afcb61" opacity=".22"/>
+
+  <path d="M0 392c150-34 280 18 430-6s300-58 470-24 220 40 300 26v212H0Z" fill="url(#sea)" opacity=".9"/>
+  <path d="M0 430c190-22 330 30 520 4s330-46 680-6v172H0Z" fill="#064b43" opacity=".55"/>
+  <path d="M0 500c210-24 360 20 560 2s320-30 640-4v102H0Z" fill="#d9e9d9" opacity=".14"/>
+
+  <g opacity=".92">
+    <path d="M75 408h282v132H75Z" fill="#064b43"/>
+    <path d="M92 382h248l26 26H66Z" fill="#d9e9d9" opacity=".32"/>
+    <path d="M105 430h46v46h-46Zm70 0h46v46h-46Zm70 0h46v46h-46Z" fill="#afcb61" opacity=".72"/>
+    <path d="M315 330h176v210H315Z" fill="#087d63"/>
+    <path d="M336 354h134v28H336Z" fill="#d9e9d9" opacity=".7"/>
+    <path d="M350 400h30v140h-30Zm48 0h30v140h-30Zm48 0h30v140h-30Z" fill="#064b43" opacity=".5"/>
+    <path d="M315 330h176l-28-30H343Z" fill="#65b99a" opacity=".8"/>
+  </g>
+
+  <g fill="none" stroke="#d9e9d9" stroke-linecap="round">
+    <path d="M850 430c18-58 2-104-18-136" stroke-width="7" opacity=".6"/>
+    <path d="M832 330c-32-34-64-36-94-22 38 4 62 12 94 22Zm0 0c36-28 68-22 92-4-38-4-62 0-92 4Zm-4 34c-28-24-54-24-78-10 30 2 50 6 78 10Z" stroke-width="5" opacity=".55"/>
+  </g>
+
+  <text x="72" y="238" fill="#eef8ea" font-family="Georgia, 'Times New Roman', serif" font-size="68">Le Littoral</text>
+  <text x="76" y="284" fill="#afcb61" font-family="Arial, sans-serif" font-size="18" letter-spacing="6">GRAND-POPO · BÉNIN</text>
+  <text x="76" y="560" fill="#d9e9d9" font-family="Arial, sans-serif" font-size="17" letter-spacing="2">SÉJOURNER AU RYTHME DE L'ATLANTIQUE</text>
+</svg>
