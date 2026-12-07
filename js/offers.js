@@ -47,17 +47,17 @@
       id: "restaurant",
       title: "Restaurant",
       category: "SAVEURS LOCALES",
-      image: imageRoot + "littoral-restaurant.svg",
-      alt: "Illustration d’un repas sur une terrasse tropicale",
+      image: imageRoot + "4.jpeg",
+      alt: "Repas servi sur une terrasse tropicale",
       description:
         "Une cuisine inspirée des produits et des saveurs de la région, pour savourer une pause gourmande et partager un repas dans une atmosphère accueillante.",
       detailTitle: "Côté cuisine",
       detailItems: [
-        { image: imageRoot + "details-food-0.svg", title: "Poissons & grillades", text: "Poisson grillé, brochettes et accompagnements de saison." },
-        { image: imageRoot + "details-food-1.svg", title: "Saveurs béninoises", text: "Plats inspirés de la cuisine locale, riz et légumes." },
-        { image: imageRoot + "details-food-2.svg", title: "Choix végétariens", text: "Assiettes de légumes et alternatives sans viande sur demande." },
-        { image: imageRoot + "details-food-3.svg", title: "Desserts", text: "Fruits frais et douceurs pour terminer le repas." },
-        { image: imageRoot + "details-services-5.svg", title: "Repas en groupe", text: "Menus à convenir pour les familles et les groupes." },
+        { image: imageRoot + "29.jpeg", title: "Poissons & grillades", text: "Poisson grillé, brochettes et accompagnements de saison." },
+        { image: imageRoot + "15.jpeg", title: "Saveurs béninoises", text: "Plats inspirés de la cuisine locale, riz et légumes." },
+        { image: imageRoot + "14.jpeg", title: "Choix végétariens", text: "Assiettes de légumes et alternatives sans viande sur demande." },
+        { image: imageRoot + "16.jpeg", title: "Desserts", text: "Fruits frais et douceurs pour terminer le repas." },
+        { image: imageRoot + "5.jpeg", title: "Repas en groupe", text: "Menus à convenir pour les familles et les groupes." },
       ],
       practical: "Signalez vos allergies et préférences alimentaires lors de votre demande.",
     },
@@ -65,17 +65,17 @@
       id: "bar",
       title: "Bar",
       category: "INSTANTS PARTAGÉS",
-      image: imageRoot + "littoral-bar.svg",
-      alt: "Illustration de boissons fruitées sur une terrasse",
+      image: imageRoot + "6.jpeg",
+      alt: "Boissons fruitées servies en terrasse",
       description:
         "Un espace convivial pour se retrouver autour d’une boisson, discuter après une journée de découverte et profiter tranquillement de l’ambiance du littoral.",
       detailTitle: "La carte des boissons",
       detailItems: [
-        { image: imageRoot + "details-drinks-0.svg", title: "Cocktails", text: "Créations fruitées et cocktails classiques." },
-        { image: imageRoot + "details-drinks-1.svg", title: "Sans alcool", text: "Mocktails, jus de fruits et boissons fraîches." },
-        { image: imageRoot + "details-drinks-2.svg", title: "Boissons chaudes", text: "Café, thé et infusions pour une pause tranquille." },
-        { image: imageRoot + "details-drinks-3.svg", title: "Bières & vins", text: "Une sélection pour accompagner vos moments de partage." },
-        { image: imageRoot + "details-drinks-4.svg", title: "À grignoter", text: "Petites bouchées pour prolonger l’apéritif." },
+        { image: imageRoot + "17.jpeg", title: "Cocktails", text: "Créations fruitées et cocktails classiques." },
+        { image: imageRoot + "21.jpeg", title: "Sans alcool", text: "Mocktails, jus de fruits et boissons fraîches." },
+        { image: imageRoot + "18.jpeg", title: "Boissons chaudes", text: "Café, thé et infusions pour une pause tranquille." },
+        { image: imageRoot + "19.jpeg", title: "Bières & vins", text: "Une sélection pour accompagner vos moments de partage." },
+        { image: imageRoot + "20.jpeg", title: "À grignoter", text: "Petites bouchées pour prolonger l’apéritif." },
       ],
       practical: "Les boissons alcoolisées sont réservées aux adultes ; consommez avec modération.",
     },
@@ -83,17 +83,17 @@
       id: "detente",
       title: "Espace détente",
       category: "LE TEMPS DE RALENTIR",
-      image: imageRoot + "littoral-piscine.svg",
-      alt: "Illustration d’une piscine entourée de palmiers",
+      image: imageRoot + "9.jpeg",
+      alt: "Piscine entourée de palmiers",
       description:
         "Une piscine et des espaces extérieurs pour faire une pause, lire ou simplement se ressourcer. Une invitation à ralentir et à profiter du calme, à votre rythme.",
       detailTitle: "Vos moments de détente",
       detailItems: [
-        { image: imageRoot + "details-services-0.svg", title: "Piscine", text: "Une pause rafraîchissante et des moments de baignade." },
-        { image: imageRoot + "details-services-1.svg", title: "Transats", text: "Repos au soleil ou lecture au bord de l’eau." },
-        { image: imageRoot + "details-services-1.svg", title: "Coins ombragés", text: "Espaces de pause entourés de végétation." },
-        { image: imageRoot + "details-services-2.svg", title: "Jardin", text: "Une promenade tranquille dans un cadre tropical." },
-        { image: imageRoot + "details-services-0.svg", title: "Détente en famille", text: "Des moments partagés dans les espaces extérieurs." },
+        { image: imageRoot + "9.jpeg", title: "Piscine", text: "Une pause rafraîchissante et des moments de baignade." },
+        { image: imageRoot + "10.jpeg", title: "Transats", text: "Repos au soleil ou lecture au bord de l’eau." },
+        { image: imageRoot + "8.jpeg", title: "Coins ombragés", text: "Espaces de pause entourés de végétation." },
+        { image: imageRoot + "12.jpeg", title: "Jardin", text: "Une promenade tranquille dans un cadre tropical." },
+        { image: imageRoot + "7.jpeg", title: "Détente en famille", text: "Des moments partagés dans les espaces extérieurs." },
       ],
       practical: "Les enfants restent sous la surveillance d’un adulte. Renseignez-vous sur les règles de baignade.",
     },
@@ -101,17 +101,17 @@
       id: "jeux",
       title: "Salle de jeux",
       category: "LOISIRS & CONVIVIALITÉ",
-      image: imageRoot + "littoral-jeux.svg",
-      alt: "Illustration d’une salle de loisirs avec billard et jeux",
+      image: imageRoot + "2.jpeg",
+      alt: "Salle de loisirs avec billard et jeux",
       description:
         "Un lieu de loisirs et de convivialité pour petits et grands, idéal pour partager des moments ludiques en famille ou entre amis. Les jeux et conditions d’accès sont à préciser auprès de la réception.",
       detailTitle: "Les jeux à découvrir",
       detailItems: [
-        { image: imageRoot + "details-games-0.svg", title: "Billard", text: "Parties amicales et défis entre amis." },
-        { image: imageRoot + "details-games-1.svg", title: "Baby-foot", text: "Matchs à deux ou à quatre pour jouer en équipe." },
-        { image: imageRoot + "details-games-2.svg", title: "Ping-pong", text: "Échanges rapides et petits tournois conviviaux." },
-        { image: imageRoot + "details-games-3.svg", title: "Échecs & dames", text: "Des jeux de stratégie pour prendre le temps de réfléchir." },
-        { image: imageRoot + "details-games-4.svg", title: "Cartes, dominos & jeux de société", text: "Plusieurs façons de jouer en famille ou entre amis." },
+        { image: imageRoot + "2.jpeg", title: "Billard", text: "Parties amicales et défis entre amis." },
+        { image: imageRoot + "28.jpeg", title: "Baby-foot", text: "Matchs à deux ou à quatre pour jouer en équipe." },
+        { image: imageRoot + "10.jpeg", title: "Ping-pong", text: "Échanges rapides et petits tournois conviviaux." },
+        { image: imageRoot + "7.jpeg", title: "Échecs & dames", text: "Des jeux de stratégie pour prendre le temps de réfléchir." },
+        { image: imageRoot + "1.jpeg", title: "Cartes, dominos & jeux de société", text: "Plusieurs façons de jouer en famille ou entre amis." },
       ],
       practical: "Demandez à la réception les jeux accessibles, le matériel et les conditions d’utilisation.",
     },
@@ -119,17 +119,17 @@
       id: "petit-dejeuner",
       title: "Petit-déjeuner",
       category: "DOUCEUR DU MATIN",
-      image: imageRoot + "littoral-restaurant.svg",
-      alt: "Illustration d’une table de restaurant en plein air",
+      image: imageRoot + "31.jpeg",
+      alt: "Table de restaurant en plein air",
       description:
         "Commencez la journée en douceur autour de boissons chaudes, de fruits et de douceurs, avant une promenade ou une matinée de détente. Contactez la réception pour connaître le menu, les horaires et les conditions.",
       detailTitle: "Pour bien commencer la journée",
       detailItems: [
-        { image: imageRoot + "details-drinks-2.svg", title: "Boissons chaudes", text: "Café, thé et chocolat chaud." },
-        { image: imageRoot + "details-drinks-1.svg", title: "Fruits & jus", text: "Fruits de saison et jus pour une touche de fraîcheur." },
-        { image: imageRoot + "details-food-4.svg", title: "Pains & viennoiseries", text: "Tartines, confitures et douceurs du matin." },
-        { image: imageRoot + "details-food-5.svg", title: "Option salée", text: "Œufs et accompagnements selon la formule." },
-        { image: imageRoot + "details-drinks-5.svg", title: "Envies particulières", text: "Préférences alimentaires à signaler à l’avance." },
+        { image: imageRoot + "18.jpeg", title: "Boissons chaudes", text: "Café, thé et chocolat chaud." },
+        { image: imageRoot + "21.jpeg", title: "Fruits & jus", text: "Fruits de saison et jus pour une touche de fraîcheur." },
+        { image: imageRoot + "16.jpeg", title: "Pains & viennoiseries", text: "Tartines, confitures et douceurs du matin." },
+        { image: imageRoot + "15.jpeg", title: "Option salée", text: "Œufs et accompagnements selon la formule." },
+        { image: imageRoot + "22.jpeg", title: "Envies particulières", text: "Préférences alimentaires à signaler à l’avance." },
       ],
       practical: "Les horaires, la formule et l’inclusion dans votre séjour sont à préciser auprès de la réception.",
     },
@@ -137,17 +137,17 @@
       id: "evenements",
       title: "Événements privés",
       category: "VOS MOMENTS IMPORTANTS",
-      image: imageRoot + "littoral-bar.svg",
-      alt: "Illustration d’un espace convivial en terrasse",
+      image: imageRoot + "5.jpeg",
+      alt: "Espace convivial en terrasse",
       description:
         "Réunissez vos proches ou vos collaborateurs dans un cadre chaleureux pour un repas de groupe, un anniversaire ou une rencontre professionnelle. La réception vous accompagne pour préciser vos envies, les espaces et les prestations adaptés.",
       detailTitle: "Un événement à votre image",
       detailItems: [
-        { image: imageRoot + "details-services-3.svg", title: "Anniversaires & célébrations", text: "Un cadre convivial pour vos moments importants." },
-        { image: imageRoot + "details-services-5.svg", title: "Repas de groupe", text: "Des menus et une organisation à adapter à vos invités." },
-        { image: imageRoot + "details-services-4.svg", title: "Rencontres professionnelles", text: "Réunions et temps d’échange dans une atmosphère chaleureuse." },
-        { image: imageRoot + "details-services-3.svg", title: "Décoration & installation", text: "Une ambiance et une disposition à définir ensemble." },
-        { image: imageRoot + "details-services-4.svg", title: "Accompagnement", text: "Préparation du programme et coordination des prestations." },
+        { image: imageRoot + "5.jpeg", title: "Anniversaires & célébrations", text: "Un cadre convivial pour vos moments importants." },
+        { image: imageRoot + "4.jpeg", title: "Repas de groupe", text: "Des menus et une organisation à adapter à vos invités." },
+        { image: imageRoot + "10.jpeg", title: "Rencontres professionnelles", text: "Réunions et temps d’échange dans une atmosphère chaleureuse." },
+        { image: imageRoot + "7.jpeg", title: "Décoration & installation", text: "Une ambiance et une disposition à définir ensemble." },
+        { image: imageRoot + "1.jpeg", title: "Accompagnement", text: "Préparation du programme et coordination des prestations." },
       ],
       practical: "Précisez la date, le nombre d’invités et vos besoins pour obtenir une proposition personnalisée.",
     },
@@ -158,8 +158,8 @@
       id: "standard",
       title: "Chambre simple",
       category: "L’ÉLÉGANCE ESSENTIELLE",
-      image: imageRoot + "stay-standard.svg",
-      views: [imageRoot + "stay-simple-view-0.svg", imageRoot + "stay-simple-view-1.svg"],
+      image: imageRoot + "23.jpeg",
+      views: [imageRoot + "25.jpeg", imageRoot + "26.jpeg"],
       mood: "Une escale douce, un confort qui fait du bien.",
       teaser:
         "Des matières naturelles, une lumière douce et une atmosphère accueillante pour déposer vos valises et ralentir.",
@@ -176,8 +176,8 @@
       id: "suite",
       title: "Suite",
       category: "LE PRIVILÈGE DE L’ESPACE",
-      image: imageRoot + "stay-suite.svg",
-      views: [imageRoot + "stay-suite-view-0.svg", imageRoot + "stay-suite-view-1.svg"],
+      image: imageRoot + "30.jpeg",
+      views: [imageRoot + "24.jpeg", imageRoot + "27.jpeg"],
       mood: "Plus d’espace pour savourer chaque instant.",
       teaser: "Une atmosphère raffinée et généreuse, pour transformer votre séjour en un moment à part.",
       description:
@@ -193,8 +193,8 @@
       id: "bungalow",
       title: "Bungalow",
       category: "VOTRE REFUGE CÔTÉ NATURE",
-      image: imageRoot + "stay-bungalow.svg",
-      views: [imageRoot + "stay-bungalow-view-0.svg", imageRoot + "stay-bungalow-view-1.svg"],
+      image: imageRoot + "8.jpeg",
+      views: [imageRoot + "13.jpeg", imageRoot + "28.jpeg"],
       mood: "L’intimité d’un refuge, la douceur du jardin.",
       teaser:
         "Une parenthèse indépendante dans un décor végétal, pour renouer avec les plaisirs d’un séjour au grand air.",
@@ -248,7 +248,7 @@
     article.innerHTML =
       '<div class="accommodation-photo"><img src="' +
       stay.image +
-      '" alt="Illustration : ' +
+      '" alt="Photo : ' +
       escapeHtml(stay.title) +
       '" width="1536" height="1024" loading="lazy"><span class="accommodation-number">0' +
       (index + 1) +
@@ -283,7 +283,7 @@
         return (
           "<li><img src=\"" +
           item.image +
-          '" alt="Illustration : ' +
+          '" alt="Photo : ' +
           escapeHtml(item.title) +
           '" width="506" height="335" loading="lazy"><div><strong>' +
           item.title +
@@ -305,7 +305,7 @@
       offer.image +
       '" alt="' +
       escapeHtml(offer.alt) +
-      '" width="1536" height="1024"><span>Image d’illustration</span></div>' +
+      '" width="1536" height="1024"><span>Photo de l’hôtel</span></div>' +
       '<div class="offer-dialog-copy">' +
       '<p class="offer-dialog-category">' +
       offer.category +
@@ -343,7 +343,7 @@
         return (
           '<img src="' +
           image +
-          '" alt="Illustration : ' +
+          '" alt="Photo : ' +
           escapeHtml(stay.title) +
           ", vue " +
           (index + 1) +
@@ -398,7 +398,7 @@
       '<div class="accommodation-gallery-dots">' +
       dots +
       "</div>" +
-      "<p>Images d’illustration générées</p></section>" +
+      "<p>Photos de l’hôtel Le Littoral</p></section>" +
       '<div class="offer-dialog-copy">' +
       '<p class="offer-dialog-category">' +
       stay.category +

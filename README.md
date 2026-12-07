@@ -47,6 +47,6 @@ Le thème reprend la palette demandée : Biscay Bay `#087C89`, Green Glow `#AFCB
 
 ## Notes
 
-- Les visuels d'origine n'étant pas disponibles, les images de `site-assets/images/` sont des illustrations SVG de remplacement aux mêmes proportions.
+- Les photos du site sont intégrées dans `site-assets/images/` (formats JPEG) et utilisées sur l'accueil, la galerie et les offres.
 - La vidéo de présentation n'est plus disponible à sa source d'origine : le lecteur et son affiche de remplacement sont conservés, mais la lecture peut échouer.
 - Le formulaire de contact est une démonstration pédagogique fictive : il ouvre le client de messagerie de l'utilisateur et n'envoie rien à un serveur.
