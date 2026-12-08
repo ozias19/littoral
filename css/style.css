@@ -1,0 +1,596 @@
+/* ============================================================
+   HÔTEL LE LITTORAL — STYLE COMMUN
+   ------------------------------------------------------------
+   Ce fichier s'applique à toutes les pages.
+
+   SOMMAIRE
+   1. Polices
+   2. Couleurs
+   3. Bases (texte, images, liens)
+   4. En-tête et menu
+   5. Boutons et liens
+   6. Titres de section et bannière de page
+   7. Pied de page
+   8. Tablette et mobile
+
+   POUR MODIFIER LE SITE
+   - Les couleurs sont toutes dans le bloc « 2. Couleurs ».
+   - Les styles propres à une page sont dans le fichier CSS
+     du même nom : home.css, galerie.css, offres.css, contacts.css.
+   ============================================================ */
+
+
+/* ------------------------------------------------------------
+   1. POLICES
+   Les fichiers se trouvent dans le dossier css/fonts/.
+   ------------------------------------------------------------ */
+
+/* DM Sans : texte courant */
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/dm-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC,
+    U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191,
+    U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/dm-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+    U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113,
+    U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Playfair Display : grands titres */
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/playfair-display-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC,
+    U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191,
+    U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/playfair-display-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+    U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113,
+    U+2C60-2C7F, U+A720-A7FF;
+}
+
+
+/* ------------------------------------------------------------
+   2. COULEURS
+   Changez une valeur ici : elle s'applique à tout le site.
+   ------------------------------------------------------------ */
+
+:root {
+  /* Couleurs principales */
+  --vert: #087d63;          /* header, titres, boutons sombres */
+  --vert-fonce: #064b43;    /* pied de page, textes sur fond clair */
+  --bleu: #087c89;          /* accents, sections bleues */
+  --bleu-texte: #07707b;    /* petits titres (meilleur contraste) */
+  --sable: #d9e9d9;         /* bordures et boutons clairs */
+  --sable-clair: #eef8ea;   /* textes clairs sur fond vert */
+  --lagon: #65b99a;         /* fond derrière les photos */
+  --anis: #afcb61;          /* bouton principal */
+  --ivoire: #f4f8ef;        /* fond général */
+  --papier: #e6f0e1;        /* fonds de section */
+  --encre: #123a35;         /* texte principal */
+  --gris: #506d63;          /* texte secondaire */
+  --blanc: #ffffff;
+
+  /* Typographie */
+  --titre: "Playfair Display", Georgia, serif;
+  --texte: "DM Sans", Arial, sans-serif;
+}
+
+
+/* ------------------------------------------------------------
+   3. BASES
+   ------------------------------------------------------------ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--texte);
+  color: var(--encre);
+  background: var(--ivoire);
+  line-height: 1.65;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--titre);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+h1 em,
+h2 em {
+  font-weight: 400;
+  color: var(--bleu);
+}
+
+
+/* ------------------------------------------------------------
+   4. EN-TÊTE ET MENU
+   ------------------------------------------------------------ */
+
+.site-header {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 116px;
+  padding: 0 7%;
+  background: var(--vert);
+  color: var(--blanc);
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  text-decoration: none;
+}
+
+/* Logo de l'en-tête. Il remplace le nom écrit en toutes lettres. */
+.brand-logo {
+  display: block;
+  width: auto;
+  height: 80px;
+  max-width: none;
+  object-fit: contain;
+  border: 1px solid rgba(238, 248, 234, 0.25);
+  border-radius: 3px;
+}
+
+.brand-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.brand-name {
+  margin: 5px 0;
+  font-family: var(--titre);
+  font-size: 28px;
+  color: var(--sable);
+}
+
+.brand-place {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--sable-clair);
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.main-nav a {
+  position: relative;
+  font-size: 14px;
+  color: #f3f9f0;
+  text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: var(--sable-clair);
+}
+
+/* Soulignement au survol (uniquement sur ordinateur) */
+@media (min-width: 761px) {
+  .main-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -5px;
+    height: 1px;
+    background: currentColor;
+    opacity: 0;
+  }
+
+  .main-nav a:hover::after,
+  .main-nav a.active::after {
+    opacity: 1;
+  }
+}
+
+.header-cta {
+  padding: 15px 22px;
+  border-radius: 2px;
+  background: var(--sable);
+  color: var(--vert-fonce);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.header-cta span {
+  margin-left: 12px;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  color: var(--blanc);
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.site-header a:focus-visible,
+.site-header button:focus-visible {
+  outline: 2px solid var(--sable-clair);
+  outline-offset: 4px;
+}
+
+
+/* ------------------------------------------------------------
+   5. BOUTONS ET LIENS
+   ------------------------------------------------------------ */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  padding: 15px 23px;
+  border: 0;
+  font: 600 12px var(--texte);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button-sand {
+  background: var(--anis);
+  color: var(--vert-fonce);
+}
+
+.button-sand:hover {
+  background: var(--sable);
+  color: var(--vert-fonce);
+}
+
+.button-dark {
+  background: var(--vert);
+  color: var(--blanc);
+}
+
+.button-dark:hover {
+  background: var(--bleu);
+}
+
+.button-outline {
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  background: transparent;
+  color: var(--blanc);
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 18px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--bleu);
+  color: var(--vert);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.text-link span {
+  margin-left: 15px;
+}
+
+.text-link-light {
+  color: var(--blanc);
+  border-color: var(--sable);
+}
+
+
+/* ------------------------------------------------------------
+   6. TITRES, SECTIONS ET BANNIÈRE DE PAGE
+   ------------------------------------------------------------ */
+
+.section-wrap {
+  padding: 110px 9%;
+}
+
+.section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  color: var(--vert);
+  font-size: clamp(34px, 4vw, 51px);
+}
+
+.eyebrow {
+  margin-bottom: 19px;
+  color: var(--bleu-texte);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* Les petits titres deviennent clairs sur les fonds sombres */
+.hero .eyebrow,
+.page-hero .eyebrow,
+.experience-band .eyebrow,
+.manager-section .eyebrow,
+.coast-content .eyebrow,
+.services-section .eyebrow {
+  color: var(--sable-clair);
+}
+
+.page-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 440px;
+  padding: 70px 10%;
+  background-position: center;
+  background-size: cover;
+  color: var(--blanc);
+}
+
+.page-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(5, 47, 43, 0.8), rgba(5, 47, 43, 0.25));
+}
+
+.page-hero > div {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+}
+
+.page-hero h1 {
+  margin-bottom: 24px;
+  font-size: clamp(48px, 6.5vw, 82px);
+}
+
+.page-hero h1 em {
+  color: var(--sable-clair);
+}
+
+.page-hero p:not(.eyebrow) {
+  max-width: 470px;
+  color: #eaf6e7;
+  font-size: 14px;
+}
+
+
+/* ------------------------------------------------------------
+   7. PIED DE PAGE
+   ------------------------------------------------------------ */
+
+.site-footer {
+  padding: 65px 9% 20px;
+  background: var(--vert-fonce);
+  color: #eaf2e7;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.3fr 1fr;
+  gap: 35px;
+  padding-bottom: 55px;
+}
+
+.brand-footer {
+  width: max-content;
+}
+
+.footer-main .footer-tagline {
+  margin-top: 20px;
+  color: var(--sable-clair);
+  font: italic 15px var(--titre);
+}
+
+.footer-main h3 {
+  margin-bottom: 17px;
+  color: var(--sable-clair);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.footer-main > div:not(:first-child) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.footer-main p,
+.footer-main a:not(.brand) {
+  color: #cbddcf;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.footer-main a:hover {
+  color: var(--sable);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  color: #b9cdbe;
+  font-size: 11px;
+}
+
+
+/* ------------------------------------------------------------
+   8. TABLETTE ET MOBILE
+   ------------------------------------------------------------ */
+
+@media (max-width: 1000px) {
+  .site-header {
+    padding: 0 4%;
+  }
+
+  .main-nav {
+    gap: 18px;
+  }
+
+  .section-wrap {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 96px;
+    padding: 15px 5%;
+  }
+
+  .brand-name {
+    font-size: 27px;
+  }
+
+  .brand-logo {
+    height: 64px;
+  }
+
+  .menu-toggle {
+    display: block;
+    margin-left: auto;
+  }
+
+  .header-cta {
+    display: none;
+  }
+
+  .main-nav {
+    order: 3;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    width: 100%;
+    padding: 8px 0 12px;
+  }
+
+  /* Le JavaScript ajoute la classe « is-open » à l'ouverture */
+  .main-nav.is-open {
+    display: flex;
+  }
+
+  .main-nav a {
+    width: 100%;
+    padding: 10px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .section-wrap {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .page-hero {
+    min-height: 390px;
+    padding: 60px 7%;
+  }
+
+  .page-hero h1 {
+    font-size: 49px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 460px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 36px;
+  }
+}
+
+/* Réduit les mouvements pour les personnes qui le demandent
+   dans les réglages de leur appareil. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

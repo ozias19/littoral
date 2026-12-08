@@ -8,8 +8,7 @@
 
   if (!pleasureGrid || !accommodationGrid || !dialogsRoot) return;
 
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  var imageRoot = "../site-assets/images/";
+  var imageRoot = "images/";
 
   var escapeHtml = function (value) {
     return String(value)
@@ -383,7 +382,6 @@
       "</span></div>" +
       '<div class="accommodation-gallery-controls">' +
       '<button type="button" data-gallery-prev aria-label="Image précédente">←</button>' +
-      '<button type="button" data-gallery-play>Lancer le diaporama</button>' +
       '<button type="button" data-gallery-next aria-label="Image suivante">→</button>' +
       "</div>" +
       '<div class="accommodation-gallery-dots">' +
@@ -443,8 +441,6 @@
     dialog.__opener = opener || document.activeElement;
     if (typeof dialog.showModal === "function") dialog.showModal();
     else dialog.setAttribute("open", "");
-    var gallery = dialog.querySelector("[data-gallery]");
-    if (gallery && gallery.__start) gallery.__start();
   };
 
   document.addEventListener(
@@ -493,10 +489,7 @@
     var images = Array.prototype.slice.call(frame.querySelectorAll("img"));
     var counter = frame.querySelector("[data-gallery-count]");
     var dots = Array.prototype.slice.call(dialog.querySelectorAll("[data-gallery-to]"));
-    var play = dialog.querySelector("[data-gallery-play]");
     var index = 0;
-    var timer = null;
-    var playing = false;
 
     var show = function (nextIndex) {
       index = ((nextIndex % images.length) + images.length) % images.length;
@@ -509,58 +502,22 @@
       if (counter) counter.textContent = "Image " + (index + 1) + " sur " + images.length;
     };
 
-    var updatePlay = function () {
-      if (play) play.textContent = playing ? "Mettre en pause" : "Lancer le diaporama";
-    };
-
-    var stop = function () {
-      playing = false;
-      updatePlay();
-      if (timer) {
-        window.clearInterval(timer);
-        timer = null;
-      }
-    };
-
-    var start = function () {
-      if (images.length < 2 || reduceMotion.matches) return;
-      playing = true;
-      updatePlay();
-      if (timer) window.clearInterval(timer);
-      timer = window.setInterval(function () {
-        show(index + 1);
-      }, 7000);
-    };
-
     dialog.querySelectorAll("[data-gallery-prev]").forEach(function (button) {
       button.addEventListener("click", function () {
-        stop();
         show(index - 1);
       });
     });
     dialog.querySelectorAll("[data-gallery-next]").forEach(function (button) {
       button.addEventListener("click", function () {
-        stop();
         show(index + 1);
       });
     });
     dots.forEach(function (dot) {
       dot.addEventListener("click", function () {
-        stop();
         show(Number(dot.getAttribute("data-gallery-to")));
       });
     });
-    if (play) {
-      play.addEventListener("click", function () {
-        if (playing) stop();
-        else start();
-      });
-    }
 
-    dialog.addEventListener("close", stop);
-    dialog.addEventListener("cancel", stop);
-
-    frame.__start = start;
     show(0);
   });
 })();

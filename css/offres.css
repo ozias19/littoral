@@ -1,0 +1,696 @@
+/* ============================================================
+   PAGE OFFRES (offres.html)
+   ------------------------------------------------------------
+   Hébergements, plaisirs du Littoral et fenêtres de détail.
+   Les cartes sont créées automatiquement par js/offers.js.
+   ============================================================ */
+
+.offers-hero {
+  background-image: url("../images/4.jpeg");
+}
+
+.offers-section {
+  padding-top: 90px;
+}
+
+
+/* ------------------------------------------------------------
+   PRÉSENTATION DE L'HÔTEL
+   ------------------------------------------------------------ */
+
+.hotel-overview {
+  padding-top: 70px;
+  padding-bottom: 0;
+}
+
+.hotel-overview h2 {
+  margin-bottom: 22px;
+  color: var(--vert);
+  font: 400 clamp(32px, 3.5vw, 46px) / 1.2 var(--titre);
+}
+
+.hotel-overview > p:not(.eyebrow) {
+  max-width: 850px;
+  font-size: 15px;
+}
+
+
+/* ------------------------------------------------------------
+   CARTES D'HÉBERGEMENT
+   ------------------------------------------------------------ */
+
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.offer-card {
+  background: var(--blanc);
+}
+
+.offer-card > img {
+  height: 250px;
+}
+
+.offer-body {
+  padding: 27px;
+}
+
+.offer-body .eyebrow {
+  margin-bottom: 12px;
+  font-size: 9px;
+}
+
+.offer-body h3 {
+  margin-bottom: 13px;
+  color: var(--vert);
+  font-size: 27px;
+}
+
+.offer-body > p:not(.eyebrow) {
+  min-height: 85px;
+  color: var(--gris);
+  font-size: 13px;
+}
+
+
+/* ------------------------------------------------------------
+   « LES PLAISIRS DU LITTORAL »
+   ------------------------------------------------------------ */
+
+.services-section {
+  padding: 0;
+  background: var(--vert);
+  color: var(--blanc);
+}
+
+.services-section h2 {
+  margin-bottom: 22px;
+  font-family: var(--titre);
+  font-weight: 400;
+  font-size: clamp(34px, 4vw, 48px);
+}
+
+.pleasures-intro {
+  max-width: 620px;
+  color: var(--ivoire);
+  font-size: 14px;
+}
+
+.pleasure-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 30px 24px;
+}
+
+.pleasure-card {
+  overflow: hidden;
+  border: 1px solid var(--sable-clair);
+}
+
+.pleasure-photo {
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+}
+
+.pleasure-body {
+  padding: 24px;
+}
+
+.pleasure-category {
+  color: var(--sable-clair);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.pleasure-category span {
+  margin-right: 10px;
+  font: 18px var(--titre);
+}
+
+.pleasure-card h3 {
+  margin: 15px 0 22px;
+  font: 400 26px / 1.2 var(--titre);
+}
+
+.pleasure-detail-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-top: 1px solid var(--sable-clair);
+  background: transparent;
+  color: var(--sable-clair);
+  font: 600 12px var(--texte);
+  text-align: left;
+  cursor: pointer;
+}
+
+.pleasure-detail-trigger span {
+  font-size: 20px;
+}
+
+.pleasure-detail-trigger:focus-visible,
+.offer-dialog button:focus-visible,
+.offer-dialog a:focus-visible {
+  outline: 2px solid var(--bleu);
+  outline-offset: 3px;
+}
+
+/* Appel en bas de page */
+.offer-cta {
+  padding: 85px 20px;
+  background: var(--papier);
+  text-align: center;
+}
+
+.offer-cta h2 {
+  margin-bottom: 27px;
+  color: var(--vert);
+  font-size: clamp(34px, 4vw, 51px);
+}
+
+
+/* ------------------------------------------------------------
+   FENÊTRES DE DÉTAIL (dialog)
+   ------------------------------------------------------------ */
+
+.offer-dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  right: auto;
+  bottom: auto;
+  z-index: 60;
+  display: none;
+  grid-template-columns: 1fr 1fr;
+  width: min(740px, calc(100vw - 40px));
+  max-width: none;
+  max-height: min(620px, 86dvh);
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  border: 0;
+  border-radius: 6px;
+  background: var(--ivoire);
+  color: var(--encre);
+  box-shadow: 0 20px 80px rgba(6, 75, 67, 0.35);
+  transform: translate(-50%, -50%);
+}
+
+.offer-dialog[open] {
+  display: grid;
+}
+
+.offer-dialog::backdrop {
+  background: rgba(6, 75, 67, 0.65);
+}
+
+body:has(.offer-dialog[open]) {
+  overflow: hidden;
+}
+
+.offer-dialog-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--papier);
+  border-radius: 50%;
+  background: var(--ivoire);
+  color: var(--vert);
+  font: 26px / 1 var(--texte);
+  cursor: pointer;
+}
+
+.offer-dialog-photo {
+  position: relative;
+  min-height: 390px;
+}
+
+.offer-dialog-photo img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.offer-dialog-photo > span {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  padding: 4px 9px;
+  background: var(--ivoire);
+  color: var(--vert);
+  font-size: 10px;
+}
+
+.offer-dialog-copy {
+  max-height: min(620px, 86dvh);
+  padding: 46px 30px 26px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.offer-dialog-category {
+  margin-bottom: 14px;
+  color: var(--bleu);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.offer-dialog-title {
+  margin-bottom: 24px;
+  color: var(--vert);
+  font: 400 32px / 1.15 var(--titre);
+}
+
+.offer-dialog-label {
+  margin-bottom: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--sable);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.offer-dialog-description {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.offer-dialog-note {
+  margin: 18px 0;
+  color: var(--gris);
+  font-size: 11px;
+}
+
+.offer-dialog-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  background: var(--vert);
+  color: var(--ivoire);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.offer-dialog-back {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 4px;
+  border: 0;
+  background: transparent;
+  color: var(--vert);
+  font: 12px var(--texte);
+  cursor: pointer;
+}
+
+/* Détail d'un plaisir (restaurant, bar, détente...) */
+.offer-detail-section {
+  margin-top: 22px;
+}
+
+.offer-detail-section h3,
+.offer-detail-practical h3 {
+  margin-bottom: 12px;
+  color: var(--vert);
+  font: 600 13px var(--texte);
+}
+
+.offer-detail-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.offer-detail-list li {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--papier);
+}
+
+.offer-detail-list img {
+  width: 82px;
+  height: 68px;
+  border-radius: 3px;
+}
+
+.offer-detail-list strong {
+  display: block;
+  color: var(--vert);
+  font-size: 12px;
+}
+
+.offer-detail-list p,
+.offer-detail-practical p {
+  margin-top: 3px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.offer-detail-practical {
+  margin-top: 20px;
+  padding: 14px;
+  background: var(--papier);
+}
+
+
+/* ------------------------------------------------------------
+   FICHES DÉTAILLÉES DES HÉBERGEMENTS
+   ------------------------------------------------------------ */
+
+.accommodation-grid {
+  display: grid;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.accommodation-card {
+  overflow: hidden;
+  border: 1px solid var(--papier);
+  background: var(--blanc);
+}
+
+.accommodation-photo {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+}
+
+.accommodation-number {
+  position: absolute;
+  bottom: 14px;
+  left: 18px;
+  color: var(--ivoire);
+  font: 28px var(--titre);
+  text-shadow: 0 1px 6px var(--vert-fonce);
+}
+
+.accommodation-body {
+  padding: 26px;
+}
+
+.accommodation-body .eyebrow {
+  color: var(--bleu-texte);
+  font: 700 9px var(--texte);
+  letter-spacing: 2px;
+}
+
+.accommodation-body h3 {
+  color: var(--vert);
+  font: 400 29px / 1.15 var(--titre);
+}
+
+.accommodation-body .accommodation-teaser {
+  min-height: 92px;
+  color: var(--gris);
+  font-size: 13px;
+}
+
+.accommodation-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 16px;
+  border: 0;
+  background: var(--vert);
+  color: var(--ivoire);
+  font: 600 11px var(--texte);
+  cursor: pointer;
+}
+
+.accommodation-details span {
+  font-size: 18px;
+}
+
+.accommodation-details:focus-visible {
+  outline: 2px solid var(--bleu);
+  outline-offset: 4px;
+}
+
+.accommodation-enquire {
+  display: block;
+  margin-top: 15px;
+  color: var(--vert);
+  font-size: 11px;
+  text-align: center;
+  text-underline-offset: 4px;
+}
+
+.accommodation-mood {
+  margin-bottom: 20px;
+  color: var(--bleu);
+  font: italic 20px / 1.4 var(--titre);
+}
+
+
+/* ------------------------------------------------------------
+   GALERIE PHOTO DANS LA FICHE HÉBERGEMENT
+   ------------------------------------------------------------ */
+
+.accommodation-dialog {
+  grid-template-columns: 43% minmax(0, 1fr);
+  background: var(--blanc);
+}
+
+.accommodation-dialog .offer-dialog-copy {
+  padding: 40px 24px 20px;
+}
+
+.accommodation-dialog .offer-dialog-title {
+  margin-bottom: 12px;
+  font-size: 30px;
+}
+
+.accommodation-dialog .accommodation-mood {
+  margin-bottom: 12px;
+  font-size: 17px;
+}
+
+.accommodation-dialog .offer-dialog-description {
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.accommodation-gallery {
+  min-width: 0;
+  padding: 24px 16px;
+  background: var(--papier);
+}
+
+.accommodation-gallery h3 {
+  margin-bottom: 16px;
+  color: var(--vert);
+  font: 400 23px var(--titre);
+}
+
+.accommodation-gallery-frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+}
+
+.accommodation-gallery-counter {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 4px 8px;
+  background: var(--ivoire);
+  color: var(--vert);
+  font-size: 10px;
+}
+
+.accommodation-gallery-controls {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) 38px;
+  gap: 4px;
+  margin-top: 14px;
+}
+
+.accommodation-gallery-controls button {
+  min-height: 44px;
+  border: 1px solid var(--sable);
+  background: var(--ivoire);
+  color: var(--vert);
+  font: 11px var(--texte);
+  cursor: pointer;
+}
+
+.accommodation-gallery-controls button[data-gallery-next] {
+  grid-column: 3;
+}
+
+.accommodation-gallery-dots {
+  display: flex;
+  justify-content: center;
+}
+
+.accommodation-gallery-dots button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.accommodation-gallery-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--sable);
+}
+
+.accommodation-gallery-dots button[aria-pressed="true"] span {
+  background: var(--vert);
+}
+
+.accommodation-gallery > p {
+  color: var(--gris);
+  font-size: 10px;
+  text-align: center;
+}
+
+.accommodation-specifications {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 18px;
+  margin: 22px 0 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--sable);
+}
+
+.accommodation-specification {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: start;
+  gap: 9px;
+}
+
+.accommodation-specification > svg {
+  color: var(--bleu);
+}
+
+.accommodation-specification dt {
+  margin-bottom: 6px;
+  color: var(--vert);
+  font: 600 11px / 1.4 var(--texte);
+}
+
+.accommodation-specification dd {
+  margin: 0;
+  color: var(--gris);
+  font: 12px / 1.6 var(--texte);
+}
+
+.accommodation-specification-wide {
+  grid-column: 1 / -1;
+}
+
+.accommodation-specification ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.accommodation-specification li strong {
+  display: block;
+  color: var(--vert);
+  font-weight: 500;
+}
+
+.accommodation-specification li span {
+  display: block;
+  font-size: 11px;
+}
+
+
+/* ------------------------------------------------------------
+   TABLETTE ET MOBILE
+   ------------------------------------------------------------ */
+
+@media (max-width: 1000px) {
+  .pleasure-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .offer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .offer-body > p:not(.eyebrow) {
+    min-height: 0;
+  }
+
+  .accommodation-body .accommodation-teaser {
+    min-height: 0;
+    margin-bottom: 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .offer-dialog {
+    grid-template-columns: minmax(0, 1fr);
+    width: calc(100vw - 32px);
+    max-height: 88dvh;
+  }
+
+  .offer-dialog-photo {
+    height: 185px;
+    min-height: 0;
+  }
+
+  .offer-dialog-copy {
+    max-height: none;
+    padding: 22px;
+    overflow-y: visible;
+  }
+
+  .offer-dialog-title {
+    margin-bottom: 18px;
+    font-size: 28px;
+  }
+
+  .pleasure-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pleasure-body {
+    padding: 22px;
+  }
+
+  .accommodation-dialog {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .accommodation-dialog .offer-dialog-copy {
+    padding: 24px 20px 18px;
+  }
+
+  .accommodation-specifications {
+    gap: 18px 14px;
+  }
+}

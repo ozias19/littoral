@@ -1,0 +1,492 @@
+/* ============================================================
+   PAGE D'ACCUEIL (index.html)
+   ------------------------------------------------------------
+   Sections : bannière avec carrousel, introduction, bandeau
+   « esprit du littoral », hébergements, mot de la direction,
+   appel au bord de l'Atlantique.
+   ============================================================ */
+
+
+/* ------------------------------------------------------------
+   BANNIÈRE / CARROUSEL
+   ------------------------------------------------------------ */
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: min(720px, 78vw);
+  min-height: 570px;
+  padding: 0 10%;
+  overflow: hidden;
+  background: var(--vert);
+}
+
+.homepage-slider {
+  isolation: isolate;
+  padding-bottom: 90px;
+}
+
+/* Fond coloré qui change avec chaque ambiance */
+.slider-atmosphere {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(110deg, var(--vert-fonce), var(--vert));
+}
+
+.slider-atmosphere-1 {
+  background: linear-gradient(120deg, var(--vert), var(--bleu));
+}
+
+.slider-atmosphere-2 {
+  background: linear-gradient(110deg, var(--vert-fonce), var(--bleu));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+  padding-top: 20px;
+  color: var(--blanc);
+}
+
+.slider-content {
+  max-width: 680px;
+  color: #f5fbf3;
+}
+
+.slider-content .eyebrow,
+.slider-content em {
+  color: var(--sable-clair);
+}
+
+.hero h1 {
+  margin-bottom: 24px;
+  font-size: clamp(48px, 6.5vw, 82px);
+}
+
+.hero h1 em {
+  color: var(--sable-clair);
+}
+
+.hero-copy {
+  max-width: 490px;
+  margin-bottom: 32px;
+  color: #eaf6e7;
+  font-size: 15px;
+}
+
+/* Commandes du carrousel */
+.slider-controls {
+  position: absolute;
+  right: 7%;
+  bottom: 25px;
+  left: 10%;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--sable-clair);
+}
+
+.slider-arrow {
+  display: inline-grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.slider-arrow:hover {
+  border-color: var(--anis);
+  background: var(--anis);
+  color: var(--vert-fonce);
+}
+
+.slider-dots {
+  display: flex;
+  gap: 3px;
+}
+
+.slider-dots button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.slider-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--sable-clair);
+  opacity: 0.45;
+}
+
+.slider-dots button[aria-current="true"] span {
+  width: 20px;
+  border-radius: 5px;
+  background: var(--anis);
+  opacity: 1;
+}
+
+.slider-count {
+  margin-left: auto;
+  font: 18px var(--titre);
+  letter-spacing: 2px;
+}
+
+.slider-controls button:focus-visible,
+.stay-slider-controls button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+
+/* ------------------------------------------------------------
+   INTRODUCTION
+   ------------------------------------------------------------ */
+
+.intro {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 9%;
+}
+
+.photo-frame {
+  position: relative;
+  height: 510px;
+}
+
+/* Cadre décoratif derrière la photo */
+.photo-frame::after {
+  content: "";
+  position: absolute;
+  inset: 15px -15px -15px 15px;
+  z-index: 0;
+  border: 1px solid var(--sable);
+}
+
+.photo-frame img {
+  position: relative;
+  z-index: 1;
+}
+
+.photo-note {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  z-index: 2;
+  padding: 10px 15px;
+  background: var(--vert);
+  color: var(--sable-clair);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.intro-text h2 {
+  margin-bottom: 25px;
+  color: var(--vert);
+  font-size: clamp(34px, 4vw, 51px);
+}
+
+.intro-text > p:not(.eyebrow) {
+  max-width: 520px;
+  margin-bottom: 17px;
+  color: var(--gris);
+  font-size: 14px;
+}
+
+
+/* ------------------------------------------------------------
+   BANDEAU « L'ESPRIT DU LITTORAL »
+   ------------------------------------------------------------ */
+
+.experience-band {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  align-items: center;
+  gap: 12%;
+  padding: 75px 12%;
+  background: var(--vert);
+  color: var(--blanc);
+}
+
+.experience-band h2 {
+  font-size: clamp(36px, 4.3vw, 55px);
+}
+
+.experience-band h2 em {
+  color: var(--sable-clair);
+}
+
+.experience-band > p {
+  max-width: 390px;
+  color: var(--sable-clair);
+  font-size: 14px;
+}
+
+
+/* ------------------------------------------------------------
+   HÉBERGEMENTS (carrousel manuel)
+   ------------------------------------------------------------ */
+
+.stay {
+  padding-top: 100px;
+}
+
+.stay-slider-track {
+  display: block;
+}
+
+.stay-slider-track .stay-card {
+  width: 100%;
+  height: 430px;
+}
+
+.stay-card {
+  position: relative;
+  height: 390px;
+  overflow: hidden;
+  background: var(--lagon);
+}
+
+/* Dégradé sombre pour lire le texte sur la photo */
+.stay-card::after {
+  content: "";
+  position: absolute;
+  inset: 35% 0 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.72));
+}
+
+.stay-card > div {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  z-index: 2;
+  color: var(--blanc);
+}
+
+.stay-card span {
+  color: var(--sable);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.stay-card h3 {
+  margin-top: 7px;
+  font-size: 25px;
+}
+
+.stay-slider-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  padding-top: 22px;
+  color: var(--vert);
+  font: 17px var(--titre);
+}
+
+
+/* ------------------------------------------------------------
+   MOT DE LA DIRECTION ET VIDÉO
+   ------------------------------------------------------------ */
+
+.manager-section {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: 8%;
+  padding: 90px 9%;
+  background: var(--bleu);
+  color: var(--blanc);
+}
+
+.manager-section h2 {
+  font-size: clamp(36px, 4.3vw, 55px);
+}
+
+.manager-section h2 em {
+  color: var(--sable-clair);
+}
+
+.manager-copy > p:not(.eyebrow) {
+  margin: 23px 0;
+  color: #f2faf0;
+  font-size: 14px;
+}
+
+.video-frame {
+  position: relative;
+  min-height: 340px;
+  overflow: hidden;
+  background: var(--vert-fonce);
+}
+
+.video-frame video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  object-fit: cover;
+}
+
+.video-frame > span {
+  position: absolute;
+  bottom: 13px;
+  left: 16px;
+  color: var(--blanc);
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-shadow: 0 1px 4px #000;
+}
+
+
+/* ------------------------------------------------------------
+   APPEL « AU BORD DE L'ATLANTIQUE »
+   ------------------------------------------------------------ */
+
+.coast-callout {
+  position: relative;
+  height: 480px;
+  overflow: hidden;
+  color: var(--blanc);
+}
+
+.coast-callout > img {
+  position: absolute;
+  inset: 0;
+}
+
+.coast-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(6, 75, 67, 0.78), rgba(6, 75, 67, 0.18));
+}
+
+.coast-content {
+  position: absolute;
+  top: 50%;
+  left: 12%;
+  z-index: 2;
+  transform: translateY(-50%);
+}
+
+.coast-content h2 {
+  margin-bottom: 27px;
+  font-size: clamp(36px, 4.3vw, 55px);
+}
+
+.coast-content h2 em {
+  color: var(--sable-clair);
+}
+
+
+/* ------------------------------------------------------------
+   ADAPTATIONS TABLETTE ET MOBILE
+   ------------------------------------------------------------ */
+
+@media (max-width: 1000px) {
+  .intro {
+    gap: 6%;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    height: 78vh;
+    min-height: 590px;
+    padding: 0 7%;
+  }
+
+  .homepage-slider {
+    height: auto;
+    min-height: 700px;
+    padding-top: 75px;
+    padding-bottom: 140px;
+  }
+
+  .hero h1 {
+    font-size: 49px;
+  }
+
+  .hero-copy {
+    font-size: 14px;
+  }
+
+  .slider-controls {
+    right: 7%;
+    left: 7%;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .intro,
+  .experience-band,
+  .manager-section {
+    grid-template-columns: 1fr;
+  }
+
+  .intro {
+    gap: 55px;
+  }
+
+  .photo-frame {
+    height: 350px;
+    margin-right: 15px;
+  }
+
+  .experience-band {
+    gap: 22px;
+    padding: 60px 8%;
+  }
+
+  .section-heading .text-link {
+    margin-top: 20px;
+  }
+
+  .stay-card {
+    height: 340px;
+  }
+
+  .stay-slider-track .stay-card {
+    height: 340px;
+  }
+
+  .manager-section {
+    gap: 35px;
+    padding: 70px 7%;
+  }
+
+  .video-frame,
+  .video-frame video {
+    min-height: 260px;
+  }
+
+  .coast-callout {
+    height: 400px;
+  }
+
+  .coast-content {
+    right: 5%;
+    left: 7%;
+  }
+}
+
+@media (max-width: 460px) {
+  .intro-text h2 {
+    font-size: 36px;
+  }
+}

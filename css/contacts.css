@@ -1,0 +1,163 @@
+/* ============================================================
+   PAGE CONTACTS (contacts.html)
+   ------------------------------------------------------------
+   Bannière, coordonnées, carte et formulaire de contact.
+   ============================================================ */
+
+.contact-hero {
+  background-image: url("../images/1.jpeg");
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: start;
+  gap: 10%;
+}
+
+.contact-layout h2 {
+  margin-bottom: 25px;
+  color: var(--vert);
+  font-size: 43px;
+}
+
+/* Une ligne de coordonnées : libellé à gauche, contenu à droite */
+.contact-line {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 20px;
+  align-items: start;
+  padding: 17px 0;
+  border-top: 1px solid #c5dcc9;
+}
+
+.contact-line span {
+  color: var(--bleu);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.contact-line p {
+  color: #567369;
+  font-size: 13px;
+}
+
+/* Encadré « carte » */
+.map-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 180px;
+  margin-top: 28px;
+  padding: 24px;
+  background: linear-gradient(135deg, #d9e9d9, #b7dcca);
+  color: var(--vert);
+  text-align: center;
+}
+
+.map-mark {
+  font-size: 28px;
+}
+
+.map-placeholder strong {
+  font: 22px var(--titre);
+}
+
+.map-placeholder span,
+.map-placeholder a {
+  font-size: 11px;
+}
+
+.map-placeholder a {
+  margin-top: 8px;
+  color: var(--vert);
+  font-weight: 700;
+}
+
+/* Formulaire */
+.contact-form-wrap {
+  padding: clamp(28px, 4vw, 54px);
+  background: var(--blanc);
+}
+
+.contact-form-wrap h2 {
+  font-size: 38px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  margin: 15px 0 7px;
+  color: var(--vert);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px;
+  border: 1px solid #cadccd;
+  background: #f7fbf4;
+  font: 13px var(--texte);
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--bleu);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  align-self: flex-start;
+  margin-top: 22px;
+}
+
+.form-note {
+  margin-top: 16px;
+  color: var(--gris);
+  font-size: 10px;
+}
+
+
+/* ------------------------------------------------------------
+   TABLETTE ET MOBILE
+   ------------------------------------------------------------ */
+
+@media (max-width: 1000px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+}
+
+@media (max-width: 760px) {
+  .contact-layout {
+    gap: 55px;
+  }
+
+  .contact-line {
+    grid-template-columns: 120px 1fr;
+    gap: 12px;
+  }
+
+  .contact-form-wrap {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 460px) {
+  .contact-line {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}

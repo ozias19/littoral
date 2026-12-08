@@ -5,10 +5,9 @@ Site vitrine statique de l'Hôtel Le Littoral à Grand-Popo (Bénin), en HTML, C
 ## Pages
 
 - `index.html` — accueil
-- `hotel-littoral/index.html` — alias de l'accueil
-- `hotel-littoral/galerie.html` — galerie
-- `hotel-littoral/offres.html` — offres et fiches détaillées
-- `hotel-littoral/contacts.html` — contacts
+- `galerie.html` — galerie
+- `offres.html` — offres et fiches détaillées
+- `contacts.html` — contacts
 
 ## Lancer le site
 
@@ -29,24 +28,56 @@ Puis ouvrir `http://127.0.0.1:8123/`.
 ```text
 .
 ├── index.html
-├── hotel-littoral/       # pages secondaires
+├── galerie.html
+├── offres.html
+├── contacts.html
+├── images/               # toutes les photos et le favicon
 ├── css/
-│   ├── main.css          # navigation, mises en page partagées, animations
-│   ├── offers.css        # cartes et fenêtres de détail des offres
-│   └── pages/            # styles importés page par page
-├── js/
-│   ├── main.js           # menu mobile, carrousels, apparitions au défilement
-│   └── offers.js         # offres, fenêtres modales et galeries
-├── site-assets/          # polices, favicon, images et affiche vidéo
-└── robots.txt
+│   ├── style.css         # styles communs : couleurs, polices, header, footer
+│   ├── home.css          # page d'accueil
+│   ├── galerie.css       # page galerie
+│   ├── offres.css        # page offres et fenêtres de détail
+│   ├── contacts.css      # page contacts
+│   └── fonts/            # polices du site
+└── js/
+    ├── main.js           # menu mobile et carrousels manuels
+    └── offers.js         # cartes d'offres, fenêtres de détail et galeries
 ```
 
-## Palette
+## Modifier le site
 
-Le thème reprend la palette demandée : Biscay Bay `#087C89`, Green Glow `#AFCB61`, Teal profond `#087D63`, Vert lagon `#65B99A` et Vert brume `#D9E9D9`. Les couleurs sont centralisées dans les variables CSS (`--forest`, `--terracotta`, `--sand`, `--lagoon`, `--lime`) de `css/pages/*.css` et `css/main.css`.
+### Les couleurs
+
+Toutes les couleurs sont dans `css/style.css`, au début du fichier, dans le bloc `:root`. Il suffit de changer une valeur pour que tout le site suive.
+
+| Variable | Couleur | Utilisation |
+| --- | --- | --- |
+| `--vert` | `#087d63` | en-tête, titres, boutons sombres |
+| `--vert-fonce` | `#064b43` | pied de page, textes sur fond clair |
+| `--bleu` | `#087c89` | accents et sections bleues |
+| `--bleu-texte` | `#07707b` | petits titres |
+| `--sable` | `#d9e9d9` | bordures et boutons clairs |
+| `--sable-clair` | `#eef8ea` | textes clairs sur fond vert |
+| `--lagon` | `#65b99a` | fond derrière les photos |
+| `--anis` | `#afcb61` | bouton principal |
+| `--ivoire` | `#f4f8ef` | fond général |
+| `--papier` | `#e6f0e1` | fonds de section |
+
+### Les textes et les images
+
+- Les textes se modifient directement dans les fichiers `.html`.
+- Les images sont dans `images/`. Pour remplacer une photo, gardez le même nom de fichier ou changez le chemin dans le HTML.
+- `images/logo.jpeg` est le logo affiché en haut de chaque page. Pour le changer, gardez ce nom ou modifiez le chemin dans les quatre fichiers HTML.
+- Les offres et leurs photos sont décrites dans `js/offers.js` (tableaux `pleasures` et `accommodations`).
+
+### Les styles
+
+- `css/style.css` contient l'en-tête, le menu, les boutons, les titres de section et le pied de page.
+- Chaque page possède ensuite son propre fichier CSS, chargé après `style.css`.
+- Les fichiers sont commentés en français et organisés par section.
 
 ## Notes
 
-- Les photos du site sont intégrées dans `site-assets/images/` (formats JPEG) et utilisées sur l'accueil, la galerie et les offres.
-- La vidéo de présentation n'est plus disponible à sa source d'origine : le lecteur et son affiche de remplacement sont conservés, mais la lecture peut échouer.
+- Les photos du site sont intégrées dans `images/` (formats JPEG) et utilisées sur l'accueil, la galerie et les offres.
+- La vidéo de présentation n'est plus disponible à sa source d'origine : le lecteur est conservé avec une photo de l'hôtel en affiche, mais la lecture peut échouer.
 - Le formulaire de contact est une démonstration pédagogique fictive : il ouvre le client de messagerie de l'utilisateur et n'envoie rien à un serveur.
